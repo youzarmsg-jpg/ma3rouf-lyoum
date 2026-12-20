@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-  <channel>
-    <title>Ma3rouf Lyoum — Sidi Maarouf</title>
-    <link>https://ma3rouf-lyoum.vercel.app/</link>
-    <description>Le guide vivant de Sidi Maarouf à Casablanca : bonnes adresses, sorties et vie du quartier.</description>
-    <language>fr</language>
-    <managingEditor>youzarmsg@gmail.com (Ma3rouf Lyoum)</managingEditor>
-    <webMaster>youzarmsg@gmail.com (Ma3rouf Lyoum)</webMaster>
-  </channel>
-</rss>
+<channel>
+<title>Ma3rouf Lyoum — Sidi Maarouf</title>
+<link>https://ma3rouf-lyoum.vercel.app/</link>
+<description>Guides, vie locale et idées de sorties à Sidi Maarouf, Casablanca.</description>
+<language>fr</language>
+<managingEditor>youzarmsg@gmail.com (Ma3rouf Lyoum)</managingEditor>
+<item><title>Découvrir Sidi Maarouf : repères et idées pour explorer le quartier</title><link>https://ma3rouf-lyoum.vercel.app/articles/decouvrir-sidi-maarouf.html</link><guid>https://ma3rouf-lyoum.vercel.app/articles/decouvrir-sidi-maarouf.html</guid><description>Un guide pratique pour mieux connaître Sidi Maarouf à Casablanca.</description><pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate></item>
+<item><title>Pourquoi les commerces de proximité comptent dans la vie du quartier</title><link>https://ma3rouf-lyoum.vercel.app/articles/commerces-de-proximite.html</link><guid>https://ma3rouf-lyoum.vercel.app/articles/commerces-de-proximite.html</guid><description>Les commerces locaux rendent service et créent du lien.</description><pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate></item>
+<item><title>Idées pour profiter de son temps libre à Sidi Maarouf</title><link>https://ma3rouf-lyoum.vercel.app/articles/idees-sorties.html</link><guid>https://ma3rouf-lyoum.vercel.app/articles/idees-sorties.html</guid><description>Des pistes simples pour organiser une pause ou une sortie dans le quartier.</description><pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate></item>
+</channel></rss>
